@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:stretchColumns="*">
+    <!-- stretchColumns="*" заставляет все колонки равномерно растягиваться по ширине -->
+
+    <!-- Строка 1: Текстовое поле на всю ширину.
+         layout_span="2" заставляет его объединить две колонки (как colspan в HTML) -->
+    <TableRow>
+        <EditText
+            android:id="@+id/editText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:inputType="text"
+            android:text="New life for mirea activity!"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+    </TableRow>
+
+    <!-- Строка 2: Две кнопки -->
+    <TableRow>
+        <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ПЕРВАЯ КНОПКА" android:layout_margin="4dp"/>
+        <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ВТОРАЯ КНОПКА" android:layout_margin="4dp"/>
+    </TableRow>
+
+    <!-- Строка 3: Две кнопки -->
+    <TableRow>
+        <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ТРЕТЬЯ КНОПКА" android:layout_margin="4dp"/>
+        <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ЧЕТВЕРТАЯ КНОПКА" android:layout_margin="4dp"/>
+    </TableRow>
+
+    <!-- Строка 4: Две кнопки -->
+    <TableRow>
+        <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ПЯТАЯ КНОПКА" android:layout_margin="4dp"/>
+        <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ШЕСТАЯ КНОПКА" android:layout_margin="4dp"/>
+    </TableRow>
+
+</TableLayout>
