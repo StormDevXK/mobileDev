@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_data"
+            android:icon="@drawable/info_24px"
+            android:title="Отрасль" />
+        <item
+            android:id="@+id/nav_webview"
+            android:icon="@drawable/language_24px"
+            android:title="Браузер" />
+        <item
+            android:id="@+id/nav_music_player"
+            android:icon="@drawable/music_note_2_24px"
+            android:title="Плеер" />
+    </group>
+</menu>

@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp">
+
+    <!-- Тексты от разработчика (будут заполнены из Intent) -->
+    <TextView android:id="@+id/tvDevBook" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" />
+    <TextView android:id="@+id/tvDevQuote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20dp" />
+
+    <!-- Поля ввода для пользователя -->
+    <EditText
+        android:id="@+id/etUserBook"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите название Вашей любимой книги" />
+
+    <EditText
+        android:id="@+id/etUserQuote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите цитату из Вашей любимой книги" />
+
+    <Button
+        android:id="@+id/btnSendDataBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Отправить данные" />
+</LinearLayout>
